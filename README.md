@@ -17,6 +17,19 @@ Under the hood it's a multi-agent pipeline:
 
 I built this because reading papers as a student is painful, and I wanted to see how far grounded, citation-backed answers could go.
 
+
+### 📚 [Study Material & Quiz Generator](https://github.com/rajpriyanshi001/Agentic-AI-Assignment_2)
+
+An **AI-powered multi-agent system** that transforms course materials into structured study notes and citation-backed quizzes.
+
+- Developed **three specialized agents** for content analysis, quiz generation and accuracy verification.
+- Implemented **RAG with BM25 retrieval** and source-level citations.
+- Integrated **A2A communication**, conflict resolution and **human-in-the-loop approval**.
+- Automated generation and email notifications using **n8n**.
+
+**Tech Stack:** Python, FastAPI, RAG, BM25, A2A, n8n, Docker
+
+
 ### 🏥 [Campus Clinic Appointment Manager](https://github.com/rajpriyanshi001/Campus-Clinic-Appointment-Manager)
 A booking system for a college clinic, so students stop queuing just to get an appointment. This one is at an early stage: planned and scoped, and I'm now building it with Flask and MySQL. I'm learning backend development through it.
 
