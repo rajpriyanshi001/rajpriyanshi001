@@ -1,4 +1,4 @@
-# Hi, I'm Priyanshi 👋
+# Hi, I'm Priyanshi Raj👋
 
 I'm a third-year student who got hooked on one question: *how do you get a machine to actually understand a 20-page research paper?* That question took me from solving DSA problems in Java to building LLM apps in Python, and I'm working toward becoming an AI engineer.
 
